@@ -1,0 +1,7 @@
+aws_region             = "us-east-1"
+allowed_regions        = ["us-east-1", "us-west-2"]
+security_account_email = "aws-security@yourdomain.com"
+logging_account_email  = "aws-logging@yourdomain.com"
+staging_account_email  = "aws-staging@yourdomain.com"
+prod_account_email     = "aws-prod@yourdomain.com"
+log_bucket_name        = "yourcompany-centralized-security-audit-logs"
